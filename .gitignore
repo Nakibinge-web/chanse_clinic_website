@@ -1,0 +1,82 @@
+# Environment & Configuration Files
+backend/config/environment.php
+backend/config/database.php
+backend/config/database.production.php
+backend/config/database.development.php
+backend/config/email-sendgrid.php
+.env
+.env.local
+.env.production
+
+# Composer Dependencies
+backend/vendor/
+backend/composer.lock
+
+# Logs
+backend/logs/*.log
+logs/*.log
+*.log
+
+# Database Files
+*.sql.backup
+*.sql.gz
+*.sqlite
+*.db
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary & Cache Files
+*.tmp
+*.temp
+*.cache
+backend/cache/
+tmp/
+
+# Backup Files
+*.backup
+*.bak
+*.old
+*~
+
+# Test Files (optional - uncomment if you want to exclude)
+# backend/test-*.php
+# backend/setup-*.php
+# backend/debug-*.php
+
+# Sensitive Admin Files
+backend/admin/debug-*.php
+backend/admin/fix-*.php
+backend/admin/setup-*.php
+backend/admin/update-*.php
+backend/admin/check-*.php
+
+# Upload Directories (if you add file uploads)
+uploads/
+backend/uploads/
+
+# Node Modules (if you add npm)
+node_modules/
+package-lock.json
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Security
+*.pem
+*.key
+*.cert
+*.crt
+ssl/
